@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohith Lalam | UI/UX Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #222;
+    line-height: 1.7;
+}
+
+nav {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #FF6835;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #FFF0E5;
+}
+
+.hero h1 {
+    font-size: 64px;
+    color: #FF6835;
+}
+
+.hero h2 {
+    font-size: 28px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px auto;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    background: #BF4115;
+    color: white;
+    padding: 12px 24px;
+    margin: 10px 5px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #96330F;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 24px;
+}
+
+.heading {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about {
+    text-align: center;
+}
+
+.screens {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.screen {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #00000012;
+    text-align: center;
+    max-width: 370px;
+}
+
+.screen img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+.screen h3 {
+    margin: 15px 0 8px;
+    color: #BF4115;
+}
+
+.screen p {
+    color: #666;
+    font-size: 14px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #FFF0E5;
+    color: #BF4115;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.palette {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    text-align: center;
+}
+
+.color {
+    width: 85px;
+    height: 85px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+}
+
+.links {
+    text-align: center;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 46px;
+    }
+    .hero h2 {
+        font-size: 22px;
+    }
+    nav {
+        justify-content: center;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Rohith Lalam</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#designs">Project</a>
+        <a href="#skills">Skills</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <p>UI/UX DESIGN PORTFOLIO</p>
+    <h1>Foodie</h1>
+    <h2>Food Delivery Mobile Application</h2>
+
+    <p>
+        A modern and user-friendly mobile application
+        design focused on food discovery, intuitive
+        navigation and a seamless sign-in experience.
+    </p>
+
+    <a class="btn" href="#designs">Explore Designs</a>
+
+    <a class="btn"
+       href="https://github.com/rohith132809/Foodie-UI-UX-Design"
+       target="_blank" rel="noopener">
+       View GitHub
+    </a>
+</header>
+
+<section id="about" class="about">
+    <h2 class="heading">Project Overview</h2>
+
+    <p>
+        Foodie is a food delivery mobile application
+        UI/UX design concept created using Figma.
+        The project focuses on creating a visually
+        appealing and easy-to-use interface that
+        helps users discover food categories,
+        explore restaurants and access their accounts.
+    </p>
+
+    <br>
+
+    <p><strong>Designer:</strong> Rohith Lalam</p>
+    <p><strong>Design Tool:</strong> Figma</p>
+    <p><strong>Platform:</strong> Mobile Application</p>
+    <p><strong>Project Type:</strong> UI/UX Design Assignment</p>
+</section>
+
+<section id="designs">
+    <h2 class="heading">Mobile App Designs</h2>
+
+    <div class="screens">
+
+        <div class="screen">
+            <img src="Foodie-Login%20Screen.png"
+                 alt="Foodie Login Screen">
+
+            <h3>01. Login Screen</h3>
+
+            <p>
+                A clean login interface featuring
+                email and password fields, Google
+                sign-in, password recovery and
+                account registration options.
+            </p>
+        </div>
+
+        <div class="screen">
+            <img src="Foodie-Home%20Screen.png"
+                 alt="Foodie Home Screen">
+
+            <h3>02. Home Screen</h3>
+
+            <p>
+                A food discovery interface featuring
+                location, search, promotional offers,
+                popular food categories, restaurants
+                and bottom navigation.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="heading">Design System</h2>
+
+    <div class="palette">
+
+        <div>
+            <div class="color"
+                 style="background:#FF6835"></div>
+            <p>#FF6835</p>
+        </div>
+
+        <div>
+            <div class="color"
+                 style="background:#BF4115"></div>
+            <p>#BF4115</p>
+        </div>
+
+        <div>
+            <div class="color"
+                 style="background:#FFF0E5"></div>
+            <p>#FFF0E5</p>
+        </div>
+
+        <div>
+            <div class="color"
+                 style="background:#FFFFFF"></div>
+            <p>#FFFFFF</p>
+        </div>
+
+        <div>
+            <div class="color"
+                 style="background:#222222"></div>
+            <p>#222222</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="heading">Skills Demonstrated</h2>
+
+    <div class="skills">
+        <span>Figma</span>
+        <span>UI Design</span>
+        <span>UX Design</span>
+        <span>Mobile App Design</span>
+        <span>Typography</span>
+        <span>Colour Theory</span>
+        <span>Visual Hierarchy</span>
+        <span>Interactive Prototyping</span>
+    </div>
+</section>
+
+<section class="links">
+    <h2 class="heading">Explore My Project</h2>
+
+    <p>
+        View the original design files and
+        interactive prototype.
+    </p>
+
+    <a class="btn"
+       href="https://www.figma.com/proto/kS4rGDggSBLG24MFWu4vO2/Foodie-%E2%80%93-Food-Delivery-App?node-id=0-1&t=IWkiOtuMhOeekT8s-1"
+       target="_blank" rel="noopener">
+       Live Figma Prototype
+    </a>
+
+    <a class="btn"
+       href="https://www.figma.com/design/kS4rGDggSBLG24MFWu4vO2/Foodie-%E2%80%93-Food-Delivery-App?node-id=0-1&t=D3xW3TIuPXleEUoE-0"
+       target="_blank" rel="noopener">
+       Figma Design
+    </a>
+
+    <a class="btn"
+       href="https://github.com/rohith132809/Foodie-UI-UX-Design"
+       target="_blank" rel="noopener">
+       GitHub Repository
+    </a>
+
+    <p>
+        This project is a UI/UX design prototype,
+        not a fully functional food delivery application.
+    </p>
+</section>
+
+<footer>
+    <h3>Rohith Lalam</h3>
+    <p>UI/UX Design Portfolio</p>
+    <p>&copy; 2026 Rohith Lalam</p>
+</footer>
+
+</body>
+</html>
