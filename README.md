@@ -55,6 +55,8 @@ the Login Screen to the Home Screen.
 
 The project is a UI/UX design prototype, not a
 fully functional food delivery application.
+https://www.figma.com/proto/kS4rGDggSBLG24MFWu4vO2/Foodie-%E2%80%93-Food-Delivery-App?node-id=0-1&t=IWkiOtuMhOeekT8s-1
+##  Figma DashBoard
 https://www.figma.com/design/kS4rGDggSBLG24MFWu4vO2/Foodie-%E2%80%93-Food-Delivery-App?node-id=0-1&t=IWkiOtuMhOeekT8s-1
 
 ## Skills Demonstrated
